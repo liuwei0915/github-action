@@ -1,5 +1,8 @@
 name: Hello World
 on: [push]
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   Hello-World-Job:
     runs-on:
