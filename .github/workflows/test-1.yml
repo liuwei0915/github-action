@@ -12,7 +12,6 @@ jobs:
          echo $date
          echo $pwd
          docker --version
-         ifconfig
        #  sudo yum install -y postgresql15
  #        export PGPASSWORD='.tqJ_Rf[?MXLGtyNURC8|sD<_dSd'
   #       psql -h database-1.cnn3mmzdidcf.us-west-1.rds.amazonaws.com -U wei -d postgres -c "CREATE DATABASE mydb2;"
