@@ -4,6 +4,7 @@ jobs:
   Hello-World-Job:
     runs-on:
       - codebuild-githubrunner-${{ github.run_id }}-${{ github.run_attempt }}
+    environment: protection
     steps:
       - run: echo "Hello World!111 again in 2026-3-4-1"
       - name: Check runner logs
